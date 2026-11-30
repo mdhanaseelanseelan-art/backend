@@ -29,4 +29,4 @@ const [color,SetColor] =useState(["red","blue","green"])
   )
 }
 
-export default App
+export default App     

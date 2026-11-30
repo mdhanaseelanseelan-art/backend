@@ -3,16 +3,16 @@ import React from 'react'
 
 const App = () => {   
 
-const [program,SetProgram]=useState(["kotlin","rust","dart","MATLAB"])
+const [program,SetProgram]=useState(["kotlin","rust","dart","MATLAB","react"])
 
 
   return (
    <>
-   <div className="min-h-screen bg-gray-900 flex justify-center items-center">
+   <div >
 
    <div className="space-y-3 text-center" >
       {program.map((e,i)=>(
-        <p key={i}  className ="text-white" text-xl font-semibold>{e}</p>
+        <p key={i}  >{e}</p>
       ))}
    </div>
    </div>
@@ -20,4 +20,4 @@ const [program,SetProgram]=useState(["kotlin","rust","dart","MATLAB"])
   )
 }
 
-export default App   
+export default App   ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
